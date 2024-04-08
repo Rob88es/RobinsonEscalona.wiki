@@ -155,6 +155,57 @@ Una API, o Interfaz de Programación de Aplicaciones, es un conjunto de definici
 
 Con una API, la aplicación de recetas puede enviar un mensaje a la aplicación de lista de compras con la información de los ingredientes. La aplicación de lista de compras recibe el mensaje y utiliza la información para crear una lista de compras.
 
+En el dia a dia las APIs se usan para conectar diferentes aplicaciones y sistemas, acceder a datos y funcionalidades de forma rápida y eficiente, escalar y adaptar soluciones a diferentes necesidades, reducir costes y aumentar la eficiencia. Las API son una herramienta fundamental para el desarrollo de software moderno y son esenciales para la economía digital.
+
+**Características de las API**
+
+- Hacen la vida más sencilla a los desarrolladores
+
+- Reducen el trabajo
+
+- Controlan el acceso a los recursos
+
+- Son sencillas de utilizar
+
+- Se utilizan para la comunicación entre servicios
+
+**Tipos de Api**
+
+- Según su accesibilidad:
+
+    -  API públicas: Accesibles para cualquier desarrollador que desee utilizarlas.
+    -  API privadas: Solo disponibles para un grupo específico de usuarios, como los empleados de una empresa.
+    -  API de socios: Exclusivas para partners o colaboradores específicos.
+
+- Según su arquitectura:
+
+    -  REST API: El tipo más común, utiliza el protocolo HTTP para la transferencia de datos.
+    -  SOAP API: Basado en XML para la comunicación entre sistemas.
+    -  GraphQL API: Permite a los desarrolladores solicitar datos específicos de forma precisa y eficiente.
+
+- Según su función:
+
+    - API de datos: Proporcionan acceso a conjuntos de datos específicos.
+    - API de servicios: Ofrecen funcionalidades específicas, como procesamiento de pagos o envío de correos electrónicos.
+    - API compuestas: Combinan diferentes API para ofrecer un conjunto de funcionalidades más amplio.
+
+- Otros tipos de API:
+
+    - API de eventos: Notifican a los suscriptores cuando se produce un evento específico.
+    - API de streaming: Permiten la transmisión de datos en tiempo real.
+    - API sin servidor: Permiten ejecutar código sin necesidad de administrar servidores.
+
+**Ejemplos de API**
+
+**Google Maps:** gracias a los estándares aplicados por Google, la mayoría de los sitios web pueden usar las APIs de Google Maps para integrar mapas.
+
+**Vulcan:** esta API multiplataforma permite que los desarrolladores creen interfaces gráficas en tiempo real y de alta calidad en aplicaciones, brindando mayor rapidez y eficiencia en la comunicación entre apps y unidades de procesamiento gráfico.
+
+**Skyscanner:** esta plataforma de metabúsqueda facilita que viajeros puedan encontrar mejores tarifas para sus vuelos. Además, proporciona una API para aliados comerciales compatible con XML y JSON para el intercambio de datos.
+
+**Weather API:** un proveedor de servicios de geolocalización e información meteorológica con diversas APIs que van desde el pronóstico del clima, hasta búsquedas de zonas horarias, astronomía y más.
+
+
 En resumen, una API es una herramienta que permite a las aplicaciones compartir información y funcionalidades entre sí.
 
 ## ¿Qué es Postman?
