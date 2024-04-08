@@ -205,7 +205,6 @@ En el dia a dia las APIs se usan para conectar diferentes aplicaciones y sistema
 
 **Weather API:** un proveedor de servicios de geolocalización e información meteorológica con diversas APIs que van desde el pronóstico del clima, hasta búsquedas de zonas horarias, astronomía y más.
 
-
 En resumen, una API es una herramienta que permite a las aplicaciones compartir información y funcionalidades entre sí.
 
 ## ¿Qué es Postman?
@@ -221,6 +220,18 @@ Es una plataforma integral que te permite desarrollar, probar, documentar y comp
 - **Documentación impecable:** Genera documentación completa y profesional para tu API, incluyendo la descripción detallada de los endpoints, los parámetros y las respuestas. Comparte tu conocimiento con facilidad y facilita el uso de tu API por parte de otros.
 
 - **Colaboración sin fronteras:** Trabaja en equipo de forma eficiente. Comparte tus colecciones de peticiones con otros miembros del equipo, agilizando el desarrollo y la colaboración.
+
+####Ventajas
+
+- Interfaz intuitiva: Postman ofrece una interfaz gráfica de usuario (GUI) intuitiva y fácil de usar, lo que la hace ideal para principiantes y usuarios experimentados.
+
+- Amplia compatibilidad: Postman es compatible con una amplia gama de protocolos y tecnologías web, como HTTP, HTTPS, REST, SOAP y GraphQL.
+- Potentes funciones: Postman ofrece una variedad de funciones potentes para probar y depurar API, como la creación de colecciones de solicitudes, la gestión de variables y la configuración de pruebas automatizadas.
+- Entorno de desarrollo integrado: Postman proporciona un entorno de desarrollo integrado (IDE) para crear y probar API, lo que facilita el desarrollo y la gestión de API.
+- Comunidad activa: Postman tiene una comunidad activa de usuarios y desarrolladores que comparten consejos, trucos y soluciones en el foro de Postman.
+- Amplia biblioteca de recursos: Postman ofrece una amplia biblioteca de recursos, como tutoriales, guías y ejemplos, que pueden ayudar a los usuarios a aprender a usar Postman y a mejorar sus habilidades de prueba de API.
+
+En resumen, Postman es una herramienta poderosa y versátil para probar y depurar API. Ofrece una amplia gama de funciones y una interfaz intuitiva, lo que la hace ideal para principiantes y usuarios experimentados. Sin embargo, el plan gratuito tiene algunas limitaciones, y hay una curva de aprendizaje para dominar todas sus funciones.
 
 ## ¿Qué es el polimorfismo?
 
