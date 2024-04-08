@@ -221,7 +221,7 @@ Es una plataforma integral que te permite desarrollar, probar, documentar y comp
 
 - **Colaboración sin fronteras:** Trabaja en equipo de forma eficiente. Comparte tus colecciones de peticiones con otros miembros del equipo, agilizando el desarrollo y la colaboración.
 
-####Ventajas
+**Ventajas**
 
 - Interfaz intuitiva: Postman ofrece una interfaz gráfica de usuario (GUI) intuitiva y fácil de usar, lo que la hace ideal para principiantes y usuarios experimentados.
 
