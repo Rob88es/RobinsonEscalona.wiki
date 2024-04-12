@@ -355,6 +355,75 @@ Pero también tienen las **Desventajas** de que su alcance local puede dificulta
 
 ## ¿Qué es la palabra clave "this" en JS?
 
+**This** en JavaScript es una palabra clave muy utilizada dentro de funciones y clases, pues tiene un valor flexible. This significa esto en español y, como su nombre indica, hace referencia al objeto en cuestión. Es decir, si estamos creando cualquier función, la palabra clave this se usará para representar o llamar al objeto que dicha función está modificando.
+
+**Ejemplo:**
+
+```js
+const ejemplo = {
+color: azul,
+func: function ( ) {
+return this.color;
+},
+};
+
+console.log (ejemplo.func());   // resultado esperado: azul
+```
+Esta variable tiene dos propiedades, function y color. Aquí, this hace referencia a la constante ejemplo, pues es el objeto al que pertenece en este contexto. Entonces, al hacer que la función nos devuelva la propiedad this.color, el programa entiende que lo que hará realmente es devolvernos la propiedad ejemplo.color.
+
+## 
+Ejemplos del uso de this en JavaScript:
+
+### 1. En métodos de objeto:
+
+El uso más común de this es dentro de los métodos de objeto. Cuando se llama a un método de objeto, la palabra clave this se refiere al objeto en el que se llama al método.
+
+```js
+const persona = {
+  nombre: "Juan",
+  saludar: function() {
+    console.log(`¡Hola, mi nombre es ${this.nombre}!`);
+  }
+};
+
+persona.saludar(); // Imprime "¡Hola, mi nombre es Juan!"
+
+```
+En este ejemplo, cuando se llama al método saludar en el objeto persona, this hace referencia al objeto persona en sí. Por lo tanto, this.nombre accede al valor de la propiedad nombre del objeto, que es "Juan".
+
+### 2. En funciones constructoras:
+
+Las funciones constructoras se utilizan para crear instancias de objetos. Dentro de una función constructora, this se refiere al nuevo objeto que se está creando.
+
+```js
+function Coche(marca, modelo) {
+  this.marca = marca;
+  this.modelo = modelo;
+  this.mostrarInfo = function() {
+    console.log(`Marca: ${this.marca}, Modelo: ${this.modelo}`);
+  };
+}
+
+const auto = new Coche("Toyota", "Camry");
+auto.mostrarInfo(); // Imprime "Marca: Toyota, Modelo: Camry"
+
+```
+
+En este ejemplo, this dentro de la función constructora Coche se refiere al nuevo objeto auto que se está creando. Por lo tanto, this.marca y this.modelo se utilizan para asignar valores a las propiedades del nuevo objeto.
+
+### 3. En eventos:
+
+Cuando se maneja un evento en JavaScript, this se refiere al elemento al que se adjunta el evento.
+
+```js
+const boton = document.getElementById("miBoton");
+
+boton.addEventListener("click", function() {
+  console.log(this.textContent); // Imprime el texto del botón
+});
+```
+En este ejemplo, cuando se hace clic en el botón con el ID "miBoton", la función de controlador de eventos se llama con this refiriéndose al elemento del botón. Por lo tanto, this.textContent accede al texto del botón, que se imprime en la consola.
+
 ## Cree una función JS que acepta 4 argumentos. Suma los dos primeros argumentos, luego los dos segundos y multiplícalos. Si el número creado es mayor que 50, la consola registra "¡El número es mayor que 50!". Si es más pequeño, la consola registra "¡El número es menor que 50!"
 ```js
 const numeros = (a, b, c, d) => {
