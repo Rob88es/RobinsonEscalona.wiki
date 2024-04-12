@@ -233,9 +233,53 @@ if (calificacion >= 90) {
 ```
 ## ¿Qué es un operador ternario?
 
-El operador ternario en JavaScript, también conocido como operador condicional, es una forma concisa y elegante de escribir una sentencia if...else en una sola línea. Permite evaluar una condición y, dependiendo del resultado, asignar un valor a una variable o realizar una operación.
+El operador ternario de JavaScript (y en otros lenguajes de programación) es una forma abreviada de la sentencia if else para tomar una decisión. Usarla nos ayuda a crear código más limpio y fácil de entender y además nos ayuda a escribir código más rápido porque hay menos caracteres que escribir.
 
+Para entenderlo mejor, veamos primero la versión larga de una condición, con un ejemplo en el que vamos a mostrar un mensaje en pantalla diciendo si alguien aprueba o falla un examen basándonos en un puntaje:
 
+```js
+let puntaje = 5;
+if (puntaje >= 6) {
+   alert('Aprobaste');
+}
+else {
+   alert('Fallaste');
+}
+```
+
+```js
+let puntaje = 5;
+alert ( puntaje >= 6 ? 'Pasaste' : 'Fallaste' );
+```
+El resultado es el mismo pero el código se ve más sencillo y limpio.
+
+![Imagen](https://www.codigonaranja.com/wp-content/uploads/2018/06/if-ternario-js.jpg)
+
+Se llama ternario porque consta de 3 partes, la primera es la condición, la segunda es el valor que regresa o ejecuta si la condición es verdadera y el tercero es el valor que retorna si la condición es falsa (esta última parte es opcional).
+
+Ambos valores para falso y verdadero se separan entre ellos con el signo : mientras en el signo ? se usa para separar la condición de los posibles valores falso y verdadero.
+
+** Ejemplo práctico:**
+
+Ahora suponemos que en una variable tienes el código de género (sexo) de una persona, y deseas transformar el código a una descripción que las personas puedan leer de forma natural. Puedes usar un código como este:
+
+```js
+let genero; 
+// Convertir f a femenino y m a masculino 
+genero = 'm'; 
+alert( (genero=='m')?'Masculino':'Femenino' )
+```
+En este caso la salida será: Masculino
+
+### Desventaja 
+
+El objetivo de este operador es mantener el código corto, más fácil de leer y más fácil de escribir, pero si esto se convierte en un código demasiado grande y confuso, entonces considera utilizar la forma larga del if-else.
+
+Por ejemplo, este código funciona y es muy corto, pero también es muy difícil de leer.
+
+```js
+int a = b > 10 ? c < 20 ? 50 : 80 : e == 2 ? 4 : 8;
+```
 
 ## ¿Cuál es la diferencia entre una declaración de función y una expresión de función?
 
