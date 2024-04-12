@@ -275,14 +275,83 @@ En este caso la salida será: Masculino
 
 El objetivo de este operador es mantener el código corto, más fácil de leer y más fácil de escribir, pero si esto se convierte en un código demasiado grande y confuso, entonces considera utilizar la forma larga del if-else.
 
-Por ejemplo, este código funciona y es muy corto, pero también es muy difícil de leer.
-
 ```js
 int a = b > 10 ? c < 20 ? 50 : 80 : e == 2 ? 4 : 8;
 ```
 
+Por ejemplo, este código funciona y es muy corto, pero también es muy difícil de leer.
+
 ## ¿Cuál es la diferencia entre una declaración de función y una expresión de función?
 
+Para hacer una comparación y distinguir las diferencias primero tenemos que tener claros los conceptos de ambos.
+
+Una **declaración de función** en JavaScript es un bloque de código reutilizable que define una tarea específica. Se utiliza para encapsular una serie de instrucciones que se pueden ejecutar repetidamente desde diferentes partes del programa. Las declaraciones de funciones se definen utilizando la palabra clave function seguida del nombre de la función, los parámetros entre paréntesis y el bloque de código entre llaves.
+
+```js
+function saludar(nombre) {
+  console.log("¡Hola, " + nombre + "!");
+}
+
+saludar("Juan"); // Imprime "Hola, Juan!"
+saludar("María"); // Imprime "Hola, María!"
+```
+Podemos destacar que las **Características de las declaraciones de función** son:
+
+- **Alcance global:** Las declaraciones de funciones se definen en el ámbito global, lo que significa que son accesibles desde cualquier lugar del programa, incluso antes de su declaración.
+
+- **Hoisting:** Las declaraciones de funciones sufren hoisting, lo que significa que se elevan al principio del ámbito donde se declaran. Esto permite que la función se llame incluso antes de su declaración en el código.
+
+- **Retorno de valor:** Las funciones pueden retornar valores utilizando la palabra clave ``return``. El valor retornado puede ser cualquier tipo de dato en JavaScript.
+
+**Beneficios:**
+
+- **Reutilización de código:** Las declaraciones de funciones permiten reutilizar código similar en diferentes partes del programa, lo que hace que el código sea más organizado y eficiente.
+
+- **Modularidad:** Las declaraciones de funciones encapsulan la lógica y el comportamiento en unidades independientes, lo que mejora la modularidad del código.
+
+- **Lecturabilidad:** Las declaraciones de funciones hacen que el código sea más legible al agrupar las instrucciones relacionadas en bloques con nombres descriptivos.
+
+### Expresión de función
+
+Una expresión de función en JavaScript es una forma de definir una función sin utilizar la palabra clave function. Se almacena dentro de una variable o se asigna a una propiedad de un objeto. Las expresiones de funciones también se conocen como funciones anónimas, ya que no tienen un nombre explícito.
+
+**Sintaxis:**
+
+La sintaxis básica de una expresión de función es la siguiente:
+
+```js
+const nombreVariable = function (parámetros) {
+  // Bloque de código de la función
+};
+```
+- ``nombreVariable:`` Es el nombre de la variable que almacenará la función.
+- ``parámetros:`` Es una lista opcional de parámetros separados por comas.
+- ``bloque de código:`` Es el cuerpo de la función, donde se define la lógica que se ejecutará cuando se llame a la función.
+
+**Ejemplo:**
+```js
+var saludar = function (nombre) {
+  console.log("¡Hola " + nombre + "!");
+};
+
+saludar("Juan"); // Imprime "¡Hola Juan!"
+```
+
+En este ejemplo, la expresión de función ``saludar`` se almacena dentro de la variable ``saludar``. La función toma un parámetro llamado ``nombre`` y devuelve un mensaje de saludo personalizado.
+
+### Características:
+
+- **Ámbito:** Las expresiones de función tienen un ámbito local a la variable o propiedad donde se almacenan. Esto significa que solo son accesibles desde el bloque de código donde se definen.
+
+- **Hoisting:** Las expresiones de función no sufren hoisting, es decir, no se elevan al principio del ámbito como las declaraciones de función. Solo son accesibles después de su declaración.
+
+- **Nombres:** Las expresiones de función no tienen un nombre explícito por defecto. Sin embargo, se puede asignar un nombre a la variable o propiedad que la almacena.
+
+- **Uso:** Las expresiones de función son útiles para crear funciones de forma concisa y dinámica, especialmente dentro de expresiones o bloques de código específicos.
+
+Se puede resaltar que las expresiones de función tienen ciertas **Ventajas** porque permiten una mayor modularidad del código al encapsular funciones en variables o propiedades. Facilitan la creación de funciones dinámicamente en base a condiciones o entradas del usuario. Permiten definir funciones de forma breve y sin necesidad de la palabra clave function.
+
+Pero también tienen las **Desventajas** de que su alcance local puede dificultar su uso en algunos casos que requieren acceso global a la función. Y al no sufrir hoisting, no se pueden utilizar antes de su declaración en el código.
 
 ## ¿Qué es la palabra clave "this" en JS?
 
